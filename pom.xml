@@ -17,6 +17,10 @@
     <modules>
         <module>admin</module>
         <module>file</module>
+        <module>common</module>
+        <module>gateway</module>
+        <module>portal</module>
+        <module>mstemplate</module>
     </modules>
 
     <properties>

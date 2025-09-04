@@ -6,10 +6,21 @@
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
-        <module name="file-service" />
-        <module name="admin-service" />
+        <module name="common-security" />
+        <module name="mstemplate-api" />
+        <module name="common-rabbitmq" />
         <module name="admin-api" />
+        <module name="file-service" />
+        <module name="common-redis" />
+        <module name="portal-api" />
+        <module name="portal-service" />
+        <module name="common-domain" />
+        <module name="mstemplate-service" />
+        <module name="admin-service" />
+        <module name="gateway" />
         <module name="file-api" />
+        <module name="common-core" />
+        <module name="common-cache" />
       </profile>
     </annotationProcessing>
   </component>
@@ -17,8 +28,22 @@
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
       <module name="admin-api" options="-parameters" />
       <module name="admin-service" options="-parameters" />
+      <module name="common" options="" />
+      <module name="common-cache" options="-parameters" />
+      <module name="common-core" options="-parameters" />
+      <module name="common-domain" options="-parameters" />
+      <module name="common-rabbitmq" options="-parameters" />
+      <module name="common-redis" options="-parameters" />
+      <module name="common-security" options="-parameters" />
       <module name="file-api" options="-parameters" />
       <module name="file-service" options="-parameters" />
+      <module name="gateway" options="-parameters" />
+      <module name="mstemplate" options="" />
+      <module name="mstemplate-api" options="-parameters" />
+      <module name="mstemplate-service" options="-parameters" />
+      <module name="portal" options="" />
+      <module name="portal-api" options="-parameters" />
+      <module name="portal-service" options="-parameters" />
     </option>
   </component>
 </project>
