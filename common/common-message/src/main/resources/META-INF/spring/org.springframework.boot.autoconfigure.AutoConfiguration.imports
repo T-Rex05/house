@@ -1,0 +1,3 @@
+com.qqq.commonmessage.config.AliSmsConfig
+com.qqq.commonmessage.service.AliSmsService
+com.qqq.commonmessage.service.CaptchaService

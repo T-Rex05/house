@@ -1,0 +1,10 @@
+# 排除 MySQL 数据目录（包含所有临时文件、socket文件、日志等）
+deploy/data/
+
+# 可选择性添加其他常见忽略规则（Java项目推荐）
+*.log
+*.gz
+target/
+.idea/
+*.iml
+.DS_Store
