@@ -20,14 +20,14 @@ import org.springframework.context.annotation.Configuration;
 //当括号中条件成立时，微服务启动的时候就会被加载
 public class OSSAutoConfiguration {
     /**
-     * oss客⼾端
+     * oss客户端
      */
     public OSSClient ossClient;
     /**
-     * 初始化客⼾端
+     * 初始化客户端
      * @param prop oss配置
      * @return ossclient
-     * @throws ClientException 客⼾端异常
+     * @throws ClientException 客户端异常
      */
     @Bean
     public OSSClient ossClient(OSSProperties prop) throws ClientException {
@@ -58,7 +58,7 @@ public class OSSAutoConfiguration {
         return ossClient;
     }
     /**
-     * 关闭客⼾端
+     * 关闭客户端
      */
     @PreDestroy
     public void closeOSSClient() {

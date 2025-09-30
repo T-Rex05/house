@@ -9,7 +9,7 @@ import lombok.Data;
 @Data
 public class AppUserListReqDTO extends BasePageReqDTO {
     /**
-     * ⽤⼾id
+     * ⽤户id
      */
     private Long userId;
     /**

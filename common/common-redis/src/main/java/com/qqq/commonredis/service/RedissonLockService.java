@@ -14,7 +14,7 @@ import java.util.concurrent.TimeUnit;
 @RequiredArgsConstructor
 public class RedissonLockService {
     /**
-     * redis操作客⼾端
+     * redis操作客户端
      */
     private final RedissonClient redissonClient;
 
