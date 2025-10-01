@@ -50,9 +50,9 @@ public class JwtUtil {
 
 
     /**
-     * 根据⾝份信息获取⽤户标识
+     * 根据身份信息获取⽤户标识
      *
-     * @param claims ⾝份信息
+     * @param claims 身份信息
      * @return ⽤户ID
      */
     public static String getUserKey(Claims claims) {
@@ -73,9 +73,9 @@ public class JwtUtil {
 
 
     /**
-     * 根据⾝份信息获取⽤户ID
+     * 根据身份信息获取⽤户ID
      *
-     * @param claims ⾝份信息
+     * @param claims 身份信息
      * @return ⽤户ID
      */
     public static String getUserId(Claims claims) {
@@ -96,9 +96,9 @@ public class JwtUtil {
 
 
     /**
-     * 根据⾝份信息获取⽤户名
+     * 根据身份信息获取⽤户名
      *
-     * @param claims ⾝份信息
+     * @param claims 身份信息
      * @return ⽤户名
      */
     public static String getUserName(Claims claims) {
@@ -117,18 +117,18 @@ public class JwtUtil {
         return getValue(claims, SecurityConstants.USER_FROM);
     }
     /**
-     * 根据⾝份信息获取⽤户来源
+     * 根据身份信息获取⽤户来源
      *
-     * @param claims ⾝份信息
+     * @param claims 身份信息
      * @return ⽤户来源
      */
     public static String getUserFrom(Claims claims) {
         return getValue(claims, SecurityConstants.USER_FROM);
     }
     /**
-     * 根据⾝份信息获取键值
+     * 根据身份信息获取键值
      *
-     * @param claims ⾝份信息
+     * @param claims 身份信息
      * @param key 键
      * @return 值
      */

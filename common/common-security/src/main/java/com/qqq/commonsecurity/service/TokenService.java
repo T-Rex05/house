@@ -84,7 +84,7 @@ public class TokenService {
 
 
     /**
-     * 获取⽤户⾝份信息
+     * 获取⽤户身份信息
      *
      * @return ⽤户信息
      */
@@ -94,9 +94,9 @@ public class TokenService {
 
 
     /**
-     * 设置⽤户⾝份信息
+     * 设置⽤户身份信息
      *
-     * @param loginUserDTO ⽤户⾝份信息
+     * @param loginUserDTO ⽤户身份信息
      */
     public void setLoginUser(LoginUserDTO loginUserDTO) {
         if (null != loginUserDTO && StringUtils.isNotEmpty(loginUserDTO.getToken())) {
@@ -105,7 +105,7 @@ public class TokenService {
     }
 
     /**
-     * 获取⽤户⾝份信息
+     * 获取⽤户身份信息
      * @param request 请求信息
      * @return ⽤户信息
      */
@@ -117,7 +117,7 @@ public class TokenService {
 
 
     /**
-     * 获取⽤户⾝份信息
+     * 获取⽤户身份信息
      * @param token token信息
      * @return ⽤户信息
      */

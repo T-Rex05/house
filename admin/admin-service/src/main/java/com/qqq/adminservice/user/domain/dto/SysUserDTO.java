@@ -17,7 +17,7 @@ public class SysUserDTO implements Serializable {
      */
     private Long userId;
     /**
-     * ⾝份
+     * 身份
      */
     private String identity;
     /**

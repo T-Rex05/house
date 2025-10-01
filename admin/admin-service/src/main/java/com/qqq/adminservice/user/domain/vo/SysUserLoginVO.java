@@ -13,7 +13,7 @@ public class SysUserLoginVO extends LoginUserVO {
      */
     private String nickName;
     /**
-     * ⾝份
+     * 身份
      */
     private String identity;
     /**

@@ -70,10 +70,12 @@ public class SysUserServiceImpl implements ISysUserService {
 
         // 2、校验密码
         // 先解密，再加密（aes）：为了不让其明⽂传输。需要前后端约定密钥
+        //aes是对称加密，可逆，一旦秘钥泄露，所有密码都可被破解
         String password = AESUtil.decryptHex(passwordLoginDTO.getPassword());
         if (StringUtils.isEmpty(password)) {
             throw new ServiceException("密码解析为空", ResultCode.INVALID_PARA.getCode());
         }
+        //不可逆加密，即使是系统管理员也无法知道用户密码
         String passwordEncrypt = DigestUtil.sha256Hex(password);
         // 拿加密后的密码与数据库字段比较
         if (!passwordEncrypt.equals(sysUser.getPassword())) {

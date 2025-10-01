@@ -27,7 +27,7 @@ public class SysUser extends BaseDO {
     private String password;
 
     /**
-     * ⾝份
+     * 身份
      */
     private String identity;
 
