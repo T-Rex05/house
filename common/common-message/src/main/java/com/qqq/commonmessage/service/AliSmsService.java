@@ -56,7 +56,7 @@ public class AliSmsService {
     /**
      * 发送短信验证码
      *
-     * @param phone ⼿机号
+     * @param phone 手机号
      * @param code 验证码
      * @return 是否成功
      */
@@ -70,7 +70,7 @@ public class AliSmsService {
     /**
      * 发送模板消息
      *
-     * @param phone ⼿机号
+     * @param phone 手机号
      * @param templateCode 模板code
      * @param params 参数
      * @return 是否成功

@@ -24,7 +24,7 @@ public class AppUserDTO implements Serializable {
 
 
     /**
-     * ⼿机号
+     * 手机号
      */
     private String phoneNumber;
 

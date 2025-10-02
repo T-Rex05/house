@@ -14,7 +14,7 @@ public class SysUserListReqDTO implements Serializable {
      */
     private Long userId;
     /**
-     * ⼿机号
+     * 手机号
      */
     private String phoneNumber;
     /**

@@ -17,7 +17,7 @@ public class SysUser extends BaseDO {
     private String nickName;
 
     /**
-     * ⼿机号码
+     * 手机号码
      */
     private String phoneNumber;
 

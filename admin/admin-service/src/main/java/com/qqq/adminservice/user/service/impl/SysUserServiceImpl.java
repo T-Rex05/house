@@ -56,7 +56,7 @@ public class SysUserServiceImpl implements ISysUserService {
         // LoginUserDTO 结构为了维护登录⽤户⽣命周期
         // 因此登录完成会设置⽤户信息、token、⽣命周期等属性
         LoginUserDTO loginUserDTO = new LoginUserDTO();
-        // 1、校验⼿机号:是否合理
+        // 1、校验手机号:是否合理
         if (!VerifyUtil.checkPhone(passwordLoginDTO.getPhone())) {
             throw new ServiceException("手机号不合理", ResultCode.INVALID_PARA.getCode());
         }
@@ -110,13 +110,13 @@ public class SysUserServiceImpl implements ISysUserService {
                 throw new ServiceException("密码为空或校验失败", ResultCode.INVALID_PARA.getCode());
             }
             if (!VerifyUtil.checkPhone(sysUserDTO.getPhoneNumber())) {
-                throw new ServiceException("⼿机号格式错误", ResultCode.INVALID_PARA.getCode());
+                throw new ServiceException("手机号格式错误", ResultCode.INVALID_PARA.getCode());
             }
             // 唯一性校验
             SysUser existSysUser = sysUserMapper.selectByPhoneNumber(
                     AESUtil.encryptHex(sysUserDTO.getPhoneNumber()));
             if (null != existSysUser) {
-                throw new ServiceException("⼿机号已注册", ResultCode.INVALID_PARA.getCode());
+                throw new ServiceException("手机号已注册", ResultCode.INVALID_PARA.getCode());
             }
             // 判断身份信息
             if (StringUtils.isEmpty(sysUserDTO.getIdentity()) || null ==

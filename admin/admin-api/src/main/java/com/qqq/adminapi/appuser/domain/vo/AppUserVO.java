@@ -18,7 +18,7 @@ public class AppUserVO implements Serializable {
      */
     private String nickName;
     /**
-     * ⼿机号
+     * 手机号
      */
     private String phoneNumber;
     /**

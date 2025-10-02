@@ -26,7 +26,7 @@ public class TokenTest {
 
     @Test
     void aesTest() {
-        // ⼿机号可以明⽂传输，但不能明⽂存储
+        // 手机号可以明⽂传输，但不能明⽂存储
         String phoneNumber = "18888888888";
         System.out.println(AESUtil.encryptHex(phoneNumber));//e64c5f44dc95e4ca77d99136ea2c88c6 存储
         // 密码不能明⽂传输，也不能明⽂存储

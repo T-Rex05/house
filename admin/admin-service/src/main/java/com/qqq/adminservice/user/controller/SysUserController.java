@@ -27,7 +27,7 @@ public class SysUserController {
     private ISysUserService sysUserService;
 
     /**
-     * ⼿机号、密码登录
+     * 手机号、密码登录
      */
     @PostMapping("/login/password")
     public R<TokenVO> login(@Validated @RequestBody PasswordLoginDTO loginDTO)

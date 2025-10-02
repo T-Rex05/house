@@ -22,8 +22,8 @@ public interface AppUserMapper extends BaseMapper<AppUser> {
     AppUser selectByOpenId(@Param("openId") String openId);
 
     /**
-     * 根据⼿机号查询
-     * @param phoneNumber ⼿机号
+     * 根据手机号查询
+     * @param phoneNumber 手机号
      * @return AppUser
      */
     AppUser selectByPhoneNumber(@Param("phoneNumber") String phoneNumber);

@@ -25,7 +25,7 @@ public class ValidationUserReqDTO {
     @Min(value = 0, message = "年龄不能⼩于0岁")
     @Max(value = 60, message = "年龄不能⼤于60岁")
     private int age;
-    @Pattern(regexp = "^(13[0-9]|14[01456879]|15[0-35-9]|16[2567]|17[0-8]|18[0-9]|19[0-35-9])\\d{8}$", message = "⼿机号码格式不正确")
+    @Pattern(regexp = "^(13[0-9]|14[01456879]|15[0-35-9]|16[2567]|17[0-8]|18[0-9]|19[0-35-9])\\d{8}$", message = "手机号码格式不正确")
     private String phone;
     @Email(message = "必须符合邮箱格式")
     private String email;

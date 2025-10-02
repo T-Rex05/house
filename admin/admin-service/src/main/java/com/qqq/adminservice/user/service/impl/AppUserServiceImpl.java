@@ -131,7 +131,7 @@ public class AppUserServiceImpl implements IAppUserService {
     @Override
     public AppUserDTO registerByPhone(String phoneNumber) {
         if (StringUtils.isEmpty(phoneNumber)) {
-            throw new ServiceException("要注册的⼿机号为空！");
+            throw new ServiceException("要注册的手机号为空！");
         }
         AppUser appUser = new AppUser();
         appUser.setPhoneNumber(

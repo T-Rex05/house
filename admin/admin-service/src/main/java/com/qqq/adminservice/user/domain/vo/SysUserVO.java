@@ -18,7 +18,7 @@ public class SysUserVO implements Serializable {
      */
     private String identity;
     /**
-     * ⼿机号
+     * 手机号
      */
     private String phoneNumber;
     /**
