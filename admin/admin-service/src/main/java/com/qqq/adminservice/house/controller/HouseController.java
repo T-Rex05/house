@@ -51,7 +51,7 @@ public class HouseController implements HouseFeignClient {
     }
 
     /**
-     * 查询房源摘要列表（支持翻页、支持筛选）
+     * 查询房源摘要列表（支持翻页、支持筛选 ）
      */
     @PostMapping("/list")
     public R<BasePageVO<HouseVO>> list(@Validated @RequestBody HouseListReqDTO houseListReqDTO) {
