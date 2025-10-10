@@ -307,7 +307,7 @@ public class HouseServiceImpl implements IHouseService {
                 .filter(oldTagCode -> !newTagCodes.contains(oldTagCode))
                 .collect(Collectors.toList());
 
-        // 删除需要删除的 tagCodes 1 2
+        // 删除需要删除的tagCodes 1 2
         if (!CollectionUtils.isEmpty(deleteTagCodes)) {
             tagHouseMapper.delete(new LambdaQueryWrapper<TagHouse>()
                     .eq(TagHouse::getHouseId, houseId)
