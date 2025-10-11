@@ -299,7 +299,7 @@ public class HouseServiceImpl implements IHouseService {
         // old：1 2 3 4 5
         // new: 3 4 5 6 7
 
-        // 需要过滤出要删除的 tagCodes 1 2
+        //  需要过滤出要删除的 tagCodes 1 2
         Set<String> oldTagCodes = oldTagHouses.stream()
                 .map(TagHouse::getTagCode)
                 .collect(Collectors.toSet());
