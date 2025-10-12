@@ -6,7 +6,7 @@ import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 
 /**
- * 声明mq配置信息
+ *  声明mq配置信息
  */
 @Configuration
 @Slf4j
