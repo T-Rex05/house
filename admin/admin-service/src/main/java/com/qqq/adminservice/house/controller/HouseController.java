@@ -73,7 +73,7 @@ public class HouseController implements HouseFeignClient {
 
 
     /**
-     * 刷新房源缓存
+     * 脚本刷新房源缓存
      **/
     @GetMapping("/refresh")
     public R<Void> refreshHouseIds() {
