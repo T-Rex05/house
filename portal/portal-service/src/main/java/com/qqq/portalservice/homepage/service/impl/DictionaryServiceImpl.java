@@ -33,6 +33,12 @@ public class DictionaryServiceImpl implements IDictionaryService {
     @Autowired
     private RedisService redisService;
 
+    /**
+     * 根据字典类型查询字典数据列表
+     *
+     * @param types
+     * @return key: type  value: dataList
+     */
     @Override
     public Map<String, List<DictDataDTO>> batchFindDictionaryDataByTypes(List<String> types) {
         Map<String, List<DictDataDTO>> resultMap = new HashMap<>();
@@ -75,6 +81,12 @@ public class DictionaryServiceImpl implements IDictionaryService {
 
     }
 
+    /**
+     * 根据字典数据keys获取字典数据
+     *
+     * @param dataKeys
+     * @return
+     */
     @Override
     public Map<String, DictDataDTO> batchFindDictionaryData(List<String> dataKeys) {
 

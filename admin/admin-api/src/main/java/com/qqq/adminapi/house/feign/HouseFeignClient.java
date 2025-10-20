@@ -12,7 +12,7 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestParam;
 
 
-@FeignClient(contextId = "houseFeignClient", value = "bite-admin", path = "/house")
+@FeignClient(contextId = "houseFeignClient", value = "admin", path = "/house")
 public interface HouseFeignClient {
 
     /**
