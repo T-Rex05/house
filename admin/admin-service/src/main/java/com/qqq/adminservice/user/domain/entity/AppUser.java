@@ -11,7 +11,7 @@ import lombok.EqualsAndHashCode;
 @EqualsAndHashCode(callSuper=true)
 public class AppUser extends BaseDO {
     /**
-     * ⽤户昵称
+     * 用户昵称
      */
     private String nickName;
     /**
@@ -19,7 +19,7 @@ public class AppUser extends BaseDO {
      */
     private String phoneNumber;
     /**
-     * ⽤户头像
+     * 用户头像
      */
     private String avatar;
     /**

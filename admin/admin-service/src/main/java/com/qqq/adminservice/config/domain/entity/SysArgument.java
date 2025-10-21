@@ -12,7 +12,7 @@ import lombok.Data;
 @TableName("sys_argument")
 public class SysArgument {
     /**
-     * ⾃增主键
+     * 自增主键
      */
     @TableId(value = "id", type = IdType.AUTO)
     private Long id;

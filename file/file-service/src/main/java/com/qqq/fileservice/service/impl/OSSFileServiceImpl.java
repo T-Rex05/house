@@ -161,13 +161,13 @@ public class OSSFileServiceImpl implements IFileService {
 
     public static byte[] hmacsha256(byte[] key, String data) {
         try {
-            // 初始化HMAC密钥规格，指定算法为HMAC-SHA256并使⽤提供的密钥。
+            // 初始化HMAC密钥规格，指定算法为HMAC-SHA256并使用提供的密钥。
             SecretKeySpec secretKeySpec = new SecretKeySpec(key, "HmacSHA256");
-            // 获取Mac实例，并通过getInstance⽅法指定使⽤HMAC-SHA256算法。
+            // 获取Mac实例，并通过getInstance方法指定使用HMAC-SHA256算法。
             Mac mac = Mac.getInstance("HmacSHA256");
-            // 使⽤密钥初始化Mac对象。
+            // 使用密钥初始化Mac对象。
             mac.init(secretKeySpec);
-            // 执⾏HMAC计算，通过doFinal⽅法接收需要计算的数据并返回计算结果的数组。
+            // 执⾏HMAC计算，通过doFinal方法接收需要计算的数据并返回计算结果的数组。
             byte[] hmacBytes = mac.doFinal(data.getBytes());
             return hmacBytes;
         } catch (Exception e) {

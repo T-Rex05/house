@@ -40,7 +40,7 @@ public class AliSmsService {
     
     
     /**
-     * 是否发送短信，不发送往往⽤于测试的时候
+     * 是否发送短信，不发送往往用于测试的时候
      */
     @Value("${sms.send-message:true}")
     private boolean sendMessage;
@@ -82,7 +82,7 @@ public class AliSmsService {
             log.error("短信发送通道关闭，发送失败......{}", phone);
             return false;
         }
-        // 2 创建阿⾥云发送短信请求
+        // 2 创建阿里云发送短信请求
         SendSmsRequest sendSmsRequest = new SendSmsRequest();
         sendSmsRequest.setPhoneNumbers(phone);
         sendSmsRequest.setSignName(singName);

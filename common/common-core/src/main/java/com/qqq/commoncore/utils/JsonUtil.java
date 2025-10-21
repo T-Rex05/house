@@ -51,7 +51,7 @@ public class JsonUtil {
 
 
     /**
-     * 禁⽤构造
+     * 禁用构造
      */
     private JsonUtil() {
     }
@@ -95,10 +95,10 @@ public class JsonUtil {
 
 
     /**
-     * 字符串转换为⾃定义对象
+     * 字符串转换为自定义对象
      * @param str 要转换的字符串
-     * @param clazz ⾃定义对象的class对象
-     * @return ⾃定义对象
+     * @param clazz 自定义对象的class对象
+     * @return 自定义对象
      * @param <T> 对象类型
      */
     public static <T> T string2Obj(String str, Class<T> clazz) {
@@ -114,7 +114,7 @@ public class JsonUtil {
     }
 
     /**
-     * 字符串转换为⾃定义对象,⽀持复杂的泛型嵌套
+     * 字符串转换为自定义对象,⽀持复杂的泛型嵌套
      * @param str json字符串
      * @param valueTypeRef 对象模板信息
      * @return 对象类对应的对象
@@ -134,7 +134,7 @@ public class JsonUtil {
     }
 
     /**
-     * 字符串转换为⾃定义字段转为list,⽀持List嵌套简单对象
+     * 字符串转换为自定义字段转为list,⽀持List嵌套简单对象
      * @param str json字符串
      * @param clazz 对象类
      * @return 对象列表
@@ -155,7 +155,7 @@ public class JsonUtil {
         }
     }
     /**
-     * 字符串转换为⾃定义字段转为map,⽀持Map嵌套简单对象
+     * 字符串转换为自定义字段转为map,⽀持Map嵌套简单对象
      * @param str str 字符串信息
      * @param valueClass valueClass value的类别
      * @return map对象

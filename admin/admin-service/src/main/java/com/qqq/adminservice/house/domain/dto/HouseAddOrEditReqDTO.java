@@ -37,7 +37,7 @@ public class HouseAddOrEditReqDTO implements Serializable {
     @NotBlank(message = "朝向不能为空！")
     private String position;
 
-    @NotNull(message = "⾯积（平⽅⽶）不能为空！")
+    @NotNull(message = "⾯积（平方⽶）不能为空！")
     private Double area;
 
     @NotNull(message = "价格（元）不能为空！")

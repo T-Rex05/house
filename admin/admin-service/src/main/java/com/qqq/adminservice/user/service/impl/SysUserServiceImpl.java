@@ -53,8 +53,8 @@ public class SysUserServiceImpl implements ISysUserService {
 
     @Override
     public TokenDTO login(PasswordLoginDTO passwordLoginDTO) {
-        // LoginUserDTO 结构为了维护登录⽤户⽣命周期
-        // 因此登录完成会设置⽤户信息、token、⽣命周期等属性
+        // LoginUserDTO 结构为了维护登录用户⽣命周期
+        // 因此登录完成会设置用户信息、token、⽣命周期等属性
         LoginUserDTO loginUserDTO = new LoginUserDTO();
         // 1、校验手机号:是否合理
         if (!VerifyUtil.checkPhone(passwordLoginDTO.getPhone())) {
@@ -81,7 +81,7 @@ public class SysUserServiceImpl implements ISysUserService {
         if (!passwordEncrypt.equals(sysUser.getPassword())) {
             throw new ServiceException("密码错误", ResultCode.INVALID_PARA.getCode());
         }
-        // 3、校验⽤户状态
+        // 3、校验用户状态
         if (sysUser.getStatus().equals("disable")) {
             throw new ServiceException(ResultCode.USER_DISABLE);
         }
@@ -89,12 +89,12 @@ public class SysUserServiceImpl implements ISysUserService {
         loginUserDTO.setUserId(sysUser.getId());
         loginUserDTO.setUserName(sysUser.getNickName());
         loginUserDTO.setUserFrom("sys");
-        // 该⽅法会设置⽤户token、⽣命周期，并返回 Token
+        // 该方法会设置用户token、⽣命周期，并返回 Token
         return tokenService.createToken(loginUserDTO);
     }
 
     /**
-     * 新增或修改⽤户信息
+     * 新增或修改用户信息
      * 修改只能修改昵称、备注、状态，其他参数传了也不改，保证业务
      * 修改时，需带上昵称、备注、状态。逻辑为直接覆盖原有数据
      *
@@ -105,7 +105,7 @@ public class SysUserServiceImpl implements ISysUserService {
     public Long addOrEditUser(SysUserDTO sysUserDTO) {
         SysUser sysUser = new SysUser();
         if (null == sysUserDTO.getUserId()) {
-            // 新增⽤户
+            // 新增用户
             if (StringUtils.isEmpty(sysUserDTO.getPassword()) || !sysUserDTO.checkPassword()) {
                 throw new ServiceException("密码为空或校验失败", ResultCode.INVALID_PARA.getCode());
             }
@@ -121,9 +121,9 @@ public class SysUserServiceImpl implements ISysUserService {
             // 判断身份信息
             if (StringUtils.isEmpty(sysUserDTO.getIdentity()) || null ==
                     sysDictionaryService.selectDictDataByDataKey(sysUserDTO.getIdentity())) {
-                throw new ServiceException("⽤户身份错误", ResultCode.INVALID_PARA.getCode());
+                throw new ServiceException("用户身份错误", ResultCode.INVALID_PARA.getCode());
             }
-            // 新增⽤户才设置，修改⽤户传了也不改，保证业务
+            // 新增用户才设置，修改用户传了也不改，保证业务
             sysUser.setPassword(DigestUtil.sha256Hex(sysUserDTO.getPassword()));
             sysUser.setPhoneNumber(AESUtil.encryptHex(sysUserDTO.getPhoneNumber()));
             sysUser.setIdentity(sysUserDTO.getIdentity());
@@ -132,7 +132,7 @@ public class SysUserServiceImpl implements ISysUserService {
         sysUser.setNickName(sysUserDTO.getNickName());
         if (null == sysDictionaryService.selectDictDataByDataKey(sysUserDTO.getStatus())) {
             // 要改，但是传错了
-            throw new ServiceException("⽤户状态传参错误", ResultCode.INVALID_PARA.getCode());
+            throw new ServiceException("用户状态传参错误", ResultCode.INVALID_PARA.getCode());
         }
         sysUser.setStatus(sysUserDTO.getStatus());
         sysUser.setRemark(sysUserDTO.getRemark());
@@ -146,7 +146,7 @@ public class SysUserServiceImpl implements ISysUserService {
     }
 
     /**
-     * 查询⽤户列表
+     * 查询用户列表
      *
      * @param sysUserListReqDTO
      * @return
@@ -181,10 +181,10 @@ public class SysUserServiceImpl implements ISysUserService {
      */
     @Override
     public SysUserLoginDTO getLoginUser() {
-        // 获取⽤户登录信息
+        // 获取用户登录信息
         LoginUserDTO loginUserDTO = tokenService.getLoginUser();
         if (null == loginUserDTO || null == loginUserDTO.getUserId()) {
-            throw new ServiceException("⽤户令牌有误！", ResultCode.INVALID_PARA.getCode());
+            throw new ServiceException("用户令牌有误！", ResultCode.INVALID_PARA.getCode());
         }
         // 查询mysql
         SysUser sysUser = sysUserMapper.selectById(loginUserDTO.getUserId());

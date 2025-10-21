@@ -28,7 +28,7 @@ public class SysUserControllerTest {
     }
 
     /**
-     * 新增或修改⽤户信息
+     * 新增或修改用户信息
      */
     @Test
     @Transactional

@@ -61,8 +61,8 @@ public class UserController {
     }
 
     /**
-     * 修改⽤户信息
-     * @param userEditReqDTO ⽤户编辑DTO
+     * 修改用户信息
+     * @param userEditReqDTO 用户编辑DTO
      * @return void
      */
     @PostMapping("/edit")
@@ -73,9 +73,9 @@ public class UserController {
     }
 
     /**
-     * 获取⽤户登录信息
+     * 获取用户登录信息
      *
-     * @return ⽤户信息
+     * @return 用户信息
      */
     @GetMapping("/login_info/get")
     public R<UserVO> getLoginUser() {

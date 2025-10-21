@@ -21,6 +21,7 @@
         <module>gateway</module>
         <module>portal</module>
         <module>mstemplate</module>
+        <module>chat</module>
     </modules>
 
     <properties>

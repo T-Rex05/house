@@ -32,7 +32,7 @@ public class CaptchaService {
     @Value("${sms.send-limit:50}")
     private Integer sendLimit;
 
-    // 是否发送，默认不发送使⽤123456验证码
+    // 是否发送，默认不发送使用123456验证码
     @Value("${sms.send-message:false}")
     private boolean sendMessage;
 

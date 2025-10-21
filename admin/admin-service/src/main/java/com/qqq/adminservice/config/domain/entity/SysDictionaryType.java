@@ -30,7 +30,7 @@ public class SysDictionaryType {
      */
     private String remark;
     /**
-     * 字典类型状态 1正常 0停⽤
+     * 字典类型状态 1正常 0停用
      */
     private Integer status;
 }

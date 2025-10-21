@@ -17,9 +17,9 @@ import java.time.LocalDate;
 public class ValidationUserReqDTO {
     @NotNull(message = "昵称不能为空")
     private String name;
-    @NotBlank(message = "⽤户账号不能为空")
+    @NotBlank(message = "用户账号不能为空")
     private String userAccount;
-    @NotEmpty(message = "⽤户密码不能为空")
+    @NotEmpty(message = "用户密码不能为空")
     @Size(min = 5, max = 10, message = "密码⻓度不能少于6位，不能⼤于10位")
     private String password;
     @Min(value = 0, message = "年龄不能⼩于0岁")

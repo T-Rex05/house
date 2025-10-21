@@ -4,7 +4,7 @@ import com.qqq.commondomain.domain.vo.LoginUserVO;
 import lombok.Data;
 
 /**
- * B端⽤户登录VO
+ * B端用户登录VO
  */
 @Data
 public class SysUserLoginVO extends LoginUserVO {

@@ -32,7 +32,7 @@ public class SysUserController {
     @PostMapping("/login/password")
     public R<TokenVO> login(@Validated @RequestBody PasswordLoginDTO loginDTO)
     {
-        // ⽤户登录，获取登录token
+        // 用户登录，获取登录token
         TokenDTO tokenDTO = sysUserService.login(loginDTO);
         return R.ok(tokenDTO.convertToVO());
     }
@@ -48,7 +48,7 @@ public class SysUserController {
     }
 
     /**
-     * 查询⽤户列表
+     * 查询用户列表
      * @param sysUserListReqDTO
      * @return
      */

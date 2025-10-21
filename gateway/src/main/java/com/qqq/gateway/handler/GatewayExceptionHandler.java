@@ -30,13 +30,13 @@ public class GatewayExceptionHandler implements ErrorWebExceptionHandler {
      *
      * @param exchange ServerWebExchange
      * @param ex       异常信息
-     * @return ⽆
+     * @return 无
      */
     @Override
     public Mono<Void> handle(ServerWebExchange exchange, Throwable ex) {
         ServerHttpResponse response = exchange.getResponse();
 
-        //响应已经提交到客户端，⽆法再对这个响应进⾏常规的异常处理修改了，直接返回⼀个包含原始异常ex的Mono.error(ex)
+        //响应已经提交到客户端，无法再对这个响应进⾏常规的异常处理修改了，直接返回⼀个包含原始异常ex的Mono.error(ex)
         if (response.isCommitted()) {
             return Mono.error(ex);
         }

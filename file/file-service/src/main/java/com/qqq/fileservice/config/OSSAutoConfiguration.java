@@ -13,7 +13,7 @@ import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 
 /**
- * 阿⾥云OSS auto config
+ * 阿里云OSS auto config
  */
 @Configuration
 @ConditionalOnProperty(value = "storage.type", havingValue = "oss")
@@ -38,7 +38,7 @@ public class OSSAutoConfiguration {
         // 创建ClientBuilderConfiguration
         ClientBuilderConfiguration conf = new ClientBuilderConfiguration();
         conf.setSignatureVersion(SignVersion.V4);
-        // 使⽤内⽹endpoint进⾏上传 prop.getIntEndpoint()
+        // 使用内⽹endpoint进⾏上传 prop.getIntEndpoint()
         if (prop.getInternal()){
             ossClient = (OSSClient) OSSClientBuilder.create()
                     .endpoint(prop.getIntEndpoint())

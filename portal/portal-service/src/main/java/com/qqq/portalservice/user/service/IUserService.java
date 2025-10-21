@@ -25,16 +25,16 @@ public interface IUserService {
     String sendCode(String phone);
 
     /**
-     * 修改⽤户信息
-     * @param userEditReqDTO ⽤户编辑DTO
+     * 修改用户信息
+     * @param userEditReqDTO 用户编辑DTO
      * @return void
      */
     void edit(UserEditReqDTO userEditReqDTO);
 
     /**
-     * 获取⽤户登录信息
+     * 获取用户登录信息
      *
-     * @return ⽤户信息
+     * @return 用户信息
      */
     UserDTO getLoginUser();
 

@@ -12,7 +12,7 @@ import lombok.EqualsAndHashCode;
 public class SysUser extends BaseDO {
 
     /**
-     * ⽤户昵称
+     * 用户昵称
      */
     private String nickName;
 

@@ -42,7 +42,7 @@ public class SysArgumentServiceImpl implements ISysArgumentService {
                 .eq(SysArgument::getName, argumentAddReqDTO.getName())
                 .or()
                 .eq(SysArgument::getConfigKey, argumentAddReqDTO.getConfigKey()));
-        // 尽量减少使⽤select *
+        // 尽量减少使用select *
         // 加的时候，名和键都不能重复
         if (sysArgument != null) {
             throw new ServiceException("参数已经存在");

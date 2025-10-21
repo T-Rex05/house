@@ -18,6 +18,8 @@ spring:
         file-extension: yaml
         #共享配置
         shared-configs:
+          - dataId: share-common-${spring.profiles.active}.${spring.cloud.nacos.config.file-extension}
+            refresh: true
           - dataId: share-redis-${spring.profiles.active}.${spring.cloud.nacos.config.file-extension}
             refresh: true
           - dataId: share-mysql-${spring.profiles.active}.${spring.cloud.nacos.config.file-extension}
@@ -28,7 +30,7 @@ spring:
             refresh: true
           - dataId: share-sms-${spring.profiles.active}.${spring.cloud.nacos.config.file-extension}
             refresh: true
-# 这⼀配置⽤于定义应⽤在控制台输出⽇志时所遵循的格式规则
+# 这⼀配置用于定义应用在控制台输出⽇志时所遵循的格式规则
 logging:
   pattern:
     console: '[%thread] %-5level %logger{36} - %msg%n'

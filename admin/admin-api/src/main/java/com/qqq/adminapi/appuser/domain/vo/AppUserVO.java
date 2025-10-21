@@ -10,11 +10,11 @@ import java.io.Serializable;
 @Data
 public class AppUserVO implements Serializable {
     /**
-     * ⽤户id
+     * 用户id
      */
     private Long userId;
     /**
-     * ⽤户昵称
+     * 用户昵称
      */
     private String nickName;
     /**
@@ -22,7 +22,7 @@ public class AppUserVO implements Serializable {
      */
     private String phoneNumber;
     /**
-     * ⽤户头像
+     * 用户头像
      */
     private String avatar;
     /**

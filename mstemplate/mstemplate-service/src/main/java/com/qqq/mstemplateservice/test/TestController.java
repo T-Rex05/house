@@ -15,7 +15,7 @@ public class TestController {
     // /test/info
     @GetMapping("/info")
     public void info() {
-        log.info("接⼝调⽤测试");
+        log.info("接⼝调用测试");
     }
 
 

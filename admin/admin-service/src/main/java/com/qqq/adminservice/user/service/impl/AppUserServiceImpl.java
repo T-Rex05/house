@@ -48,8 +48,8 @@ public class AppUserServiceImpl implements IAppUserService {
     /**
      * 微信注册
      *
-     * @param openId ⽤户微信ID
-     * @return C端⽤户DTO
+     * @param openId 用户微信ID
+     * @return C端用户DTO
      */
     @Override
     public AppUserDTO registerByOpenId(String openId) {
@@ -60,7 +60,7 @@ public class AppUserServiceImpl implements IAppUserService {
         appUser.setOpenId(openId);
 
         // ⽣成1000到9999之间的随机数
-        appUser.setNickName("租房⽤户" + (int) ((Math.random() * 9000) + 1000));
+        appUser.setNickName("租房用户" + (int) ((Math.random() * 9000) + 1000));
         appUser.setAvatar(defaultAvatar);
         appUserMapper.insert(appUser);
         AppUserDTO appUserDTO = new AppUserDTO();
@@ -75,8 +75,8 @@ public class AppUserServiceImpl implements IAppUserService {
     /**
      * 根据opneId查询
      *
-     * @param openId ⽤户微信ID
-     * @return C端⽤户DTO
+     * @param openId 用户微信ID
+     * @return C端用户DTO
      */
     @Override
     public AppUserDTO findByOpenId(String openId) {
@@ -96,10 +96,10 @@ public class AppUserServiceImpl implements IAppUserService {
     }
 
     /**
-     * 根据phone查询⽤户信息
+     * 根据phone查询用户信息
      *
-     * @param phoneNumber ⽤户手机号
-     * @return C端⽤户VO
+     * @param phoneNumber 用户手机号
+     * @return C端用户VO
      */
     @Override
     public AppUserDTO findByPhone(String phoneNumber) {
@@ -125,8 +125,8 @@ public class AppUserServiceImpl implements IAppUserService {
     /**
      * 手机号注册
      *
-     * @param phoneNumber ⽤户手机号
-     * @return C端⽤户VO
+     * @param phoneNumber 用户手机号
+     * @return C端用户VO
      */
     @Override
     public AppUserDTO registerByPhone(String phoneNumber) {
@@ -149,15 +149,15 @@ public class AppUserServiceImpl implements IAppUserService {
     }
 
     /**
-     * 编辑⽤户
+     * 编辑用户
      *
-     * @param userEditReqDTO ⽤户编辑DTO
+     * @param userEditReqDTO 用户编辑DTO
      * @return void类型
      */
     /**
-     * 编辑⽤户
+     * 编辑用户
      *
-     * @param userEditReqDTO ⽤户编辑DTO
+     * @param userEditReqDTO 用户编辑DTO
      */
     @Override
     public void edit(UserEditReqDTO userEditReqDTO) {
@@ -196,7 +196,7 @@ public class AppUserServiceImpl implements IAppUserService {
         // 查询总数
         Long totals = appUserMapper.selectCount(appUserListReqDTO);
         if (0 == totals) {
-            // ⽆数据
+            // 无数据
             result.setTotals(0);
             result.setTotalPages(0);
             result.setList(new ArrayList<>());
@@ -232,10 +232,10 @@ public class AppUserServiceImpl implements IAppUserService {
     }
 
     /**
-     * 根据⽤户id查询
+     * 根据用户id查询
      *
-     * @param userId ⽤户ID
-     * @return C端⽤户DTO
+     * @param userId 用户ID
+     * @return C端用户DTO
      */
     @Override
     public AppUserDTO findById(Long userId) {
@@ -260,8 +260,8 @@ public class AppUserServiceImpl implements IAppUserService {
     /**
      * 根据ids获取⼈员列表
      *
-     * @param userIds ⽤户ID列表
-     * @return C端⽤户DTO列表
+     * @param userIds 用户ID列表
+     * @return C端用户DTO列表
      */
     @Override
     public List<AppUserDTO> getUserList(List<Long> userIds) {

@@ -6,22 +6,22 @@ import lombok.Data;
 import java.io.Serializable;
 
 /**
- * ⽤户编辑DTO
+ * 用户编辑DTO
  */
 @Data
 public class UserEditReqDTO implements Serializable {
 
     /**
-     * ⽤户id
+     * 用户id
      */
-    @NotNull(message = "⽤户id不能为空")
+    @NotNull(message = "用户id不能为空")
     private Long userId;
     /**
-     * ⽤户昵称
+     * 用户昵称
      */
     private String nickName;
     /**
-     * ⽤户头像
+     * 用户头像
      */
     private String avatar;
 }

@@ -8,7 +8,7 @@ import org.springframework.cloud.context.config.annotation.RefreshScope;
 import org.springframework.context.annotation.Configuration;
 
 /**
- * 阿⾥云OSS 配置信息，从nacos读取
+ * 阿里云OSS 配置信息，从nacos读取
  */
 @Slf4j
 @Data

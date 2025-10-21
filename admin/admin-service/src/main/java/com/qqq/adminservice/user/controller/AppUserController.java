@@ -30,10 +30,10 @@ public class AppUserController implements AppUserFeignClient {
     private IAppUserService appUserService;
 
     /**
-     * 根据openId查询⽤户信息
+     * 根据openId查询用户信息
      *
-     * @param openId ⽤户微信ID
-     * @return C端⽤户VO
+     * @param openId 用户微信ID
+     * @return C端用户VO
      */
     @Override
     public R<AppUserVO> findByOpenId(@RequestParam String openId) {
@@ -44,8 +44,8 @@ public class AppUserController implements AppUserFeignClient {
 
     /**
      * 微信注册
-     * @param openId ⽤户微信ID
-     * @return C端⽤户VO
+     * @param openId 用户微信ID
+     * @return C端用户VO
      */
     @Override
     public R<AppUserVO> registerByOpenId(@RequestParam String openId) {
@@ -57,9 +57,9 @@ public class AppUserController implements AppUserFeignClient {
     }
 
     /**
-     * 根据phone查询⽤户信息
-     * @param phoneNumber ⽤户手机号
-     * @return C端⽤户VO
+     * 根据phone查询用户信息
+     * @param phoneNumber 用户手机号
+     * @return C端用户VO
      */
     @Override
     public R<AppUserVO> findByPhone(@RequestParam String phoneNumber) {
@@ -69,8 +69,8 @@ public class AppUserController implements AppUserFeignClient {
 
     /**
      * 手机号注册
-     * @param phoneNumber ⽤户手机号
-     * @return C端⽤户VO
+     * @param phoneNumber 用户手机号
+     * @return C端用户VO
      */
     @Override
     public R<AppUserVO> registerByPhone(String phoneNumber) {
@@ -82,8 +82,8 @@ public class AppUserController implements AppUserFeignClient {
     }
 
     /**
-     * 编辑⽤户
-     * @param userEditReqDTO ⽤户编辑DTO
+     * 编辑用户
+     * @param userEditReqDTO 用户编辑DTO
      * @return void类型
      */
     @Override
@@ -94,10 +94,10 @@ public class AppUserController implements AppUserFeignClient {
     }
 
     /**
-     * 根据userId查询⽤户信息
+     * 根据userId查询用户信息
      *
-     * @param userId ⽤户ID
-     * @return C端⽤户VO
+     * @param userId 用户ID
+     * @return C端用户VO
      */
     @Override
     public R<AppUserVO> findById(@RequestParam Long userId) {
@@ -106,10 +106,10 @@ public class AppUserController implements AppUserFeignClient {
     }
 
     /**
-     * 批量查询⽤户列表
+     * 批量查询用户列表
      *
-     * @param userIds ⽤户ID列表
-     * @return C端⽤户VO列表
+     * @param userIds 用户ID列表
+     * @return C端用户VO列表
      */
     @Override
     public R<List<AppUserVO>> list(@RequestBody List<Long> userIds) {

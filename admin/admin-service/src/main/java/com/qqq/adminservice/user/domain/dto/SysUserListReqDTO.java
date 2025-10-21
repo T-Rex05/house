@@ -10,7 +10,7 @@ import java.io.Serializable;
 @Data
 public class SysUserListReqDTO implements Serializable {
     /**
-     * ⽤户id
+     * 用户id
      */
     private Long userId;
     /**

@@ -58,9 +58,9 @@ public class UserServiceImpl implements IUserService {
         } else if (loginDTO instanceof CodeLoginDTO codeLoginDTO) {
             loginByCode(codeLoginDTO, loginUserDTO);
         } else {
-            throw new ServiceException("无效的登录⽅式！", ResultCode.INVALID_PARA.getCode());
+            throw new ServiceException("无效的登录方式！", ResultCode.INVALID_PARA.getCode());
         }
-        // 该⽅法会设置用户token、⽣命周期，并返回 Token
+        // 该方法会设置用户token、⽣命周期，并返回 Token
         loginUserDTO.setUserFrom("app");
         return tokenService.createToken(loginUserDTO);
     }

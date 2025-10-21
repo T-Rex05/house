@@ -21,29 +21,29 @@ public interface IAppUserService {
 
     /**
      * 根据openId查询
-     * @param openId ⽤户微信ID
-     * @return C端⽤户DTO
+     * @param openId 用户微信ID
+     * @return C端用户DTO
      */
     AppUserDTO findByOpenId(String openId);
 
     /**
-     * 根据phone查询⽤户信息
-     * @param phoneNumber ⽤户手机号
-     * @return C端⽤户VO
+     * 根据phone查询用户信息
+     * @param phoneNumber 用户手机号
+     * @return C端用户VO
      */
     AppUserDTO findByPhone(String phoneNumber);
 
     /**
      * 手机号注册
-     * @param phoneNumber ⽤户手机号
-     * @return C端⽤户VO
+     * @param phoneNumber 用户手机号
+     * @return C端用户VO
      */
     AppUserDTO registerByPhone(String phoneNumber);
 
     /**
-     * 编辑⽤户
+     * 编辑用户
      *
-     * @param userEditReqDTO ⽤户编辑DTO
+     * @param userEditReqDTO 用户编辑DTO
      * @return void类型
      */
     void edit(UserEditReqDTO userEditReqDTO);
@@ -56,16 +56,16 @@ public interface IAppUserService {
     BasePageDTO<AppUserDTO> getUserList(AppUserListReqDTO appUserListReqDTO);
 
     /**
-     * 根据⽤户id查询
-     * @param userId ⽤户ID
-     * @return C端⽤户DTO
+     * 根据用户id查询
+     * @param userId 用户ID
+     * @return C端用户DTO
      */
     AppUserDTO findById(Long userId);
     /**
      * 根据ids获取⼈员列表
      *
-     * @param userIds ⽤户ID列表
-     * @return C端⽤户DTO列表
+     * @param userIds 用户ID列表
+     * @return C端用户DTO列表
      */
     List<AppUserDTO> getUserList(List<Long> userIds);
 }

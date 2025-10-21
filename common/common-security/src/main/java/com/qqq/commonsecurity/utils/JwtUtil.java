@@ -38,10 +38,10 @@ public class JwtUtil {
 
 
     /**
-     * 根据令牌获取⽤户标识
+     * 根据令牌获取用户标识
      *
      * @param token 令牌
-     * @return ⽤户ID
+     * @return 用户ID
      */
     public static String getUserKey(String token) {
         Claims claims = parseToken(token);
@@ -50,10 +50,10 @@ public class JwtUtil {
 
 
     /**
-     * 根据身份信息获取⽤户标识
+     * 根据身份信息获取用户标识
      *
      * @param claims 身份信息
-     * @return ⽤户ID
+     * @return 用户ID
      */
     public static String getUserKey(Claims claims) {
         return getValue(claims, SecurityConstants.USER_KEY);
@@ -61,10 +61,10 @@ public class JwtUtil {
 
 
     /**
-     * 根据令牌获取⽤户ID
+     * 根据令牌获取用户ID
      *
      * @param token 令牌
-     * @return ⽤户ID
+     * @return 用户ID
      */
     public static String getUserId(String token) {
         Claims claims = parseToken(token);
@@ -73,10 +73,10 @@ public class JwtUtil {
 
 
     /**
-     * 根据身份信息获取⽤户ID
+     * 根据身份信息获取用户ID
      *
      * @param claims 身份信息
-     * @return ⽤户ID
+     * @return 用户ID
      */
     public static String getUserId(Claims claims) {
         return getValue(claims, SecurityConstants.USER_ID);
@@ -84,10 +84,10 @@ public class JwtUtil {
 
 
     /**
-     * 根据令牌获取⽤户名
+     * 根据令牌获取用户名
      *
      * @param token 令牌
-     * @return ⽤户名
+     * @return 用户名
      */
     public static String getUserName(String token) {
         Claims claims = parseToken(token);
@@ -96,10 +96,10 @@ public class JwtUtil {
 
 
     /**
-     * 根据身份信息获取⽤户名
+     * 根据身份信息获取用户名
      *
      * @param claims 身份信息
-     * @return ⽤户名
+     * @return 用户名
      */
     public static String getUserName(Claims claims) {
         return getValue(claims, SecurityConstants.USERNAME);
@@ -107,20 +107,20 @@ public class JwtUtil {
 
 
     /**
-     * 根据令牌获取⽤户来源
+     * 根据令牌获取用户来源
      *
      * @param token 令牌
-     * @return ⽤户来源
+     * @return 用户来源
      */
     public static String getUserFrom(String token) {
         Claims claims = parseToken(token);
         return getValue(claims, SecurityConstants.USER_FROM);
     }
     /**
-     * 根据身份信息获取⽤户来源
+     * 根据身份信息获取用户来源
      *
      * @param claims 身份信息
-     * @return ⽤户来源
+     * @return 用户来源
      */
     public static String getUserFrom(Claims claims) {
         return getValue(claims, SecurityConstants.USER_FROM);

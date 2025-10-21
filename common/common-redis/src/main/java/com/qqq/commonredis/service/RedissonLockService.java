@@ -22,13 +22,13 @@ public class RedissonLockService {
      * 获取锁
      *
      * @param lockKey 锁的key，唯⼀标识，建议模块名+唯⼀键
-     * @param expire  超时时间，单位毫秒，传⼊-1⾃动续期
+     * @param expire  超时时间，单位毫秒，传⼊-1自动续期
      * @return 获取到的RLock实例，为null则获取失败
      */
     public RLock acquire(String lockKey, long expire) {
         try {
             final RLock lockInstance = redissonClient.getLock(lockKey);
-    // 注意：如果tryLock指定了leaseTime>0就不会续期。参考 RedissonLock类的tryAcquireAsync⽅法的实现
+    // 注意：如果tryLock指定了leaseTime>0就不会续期。参考 RedissonLock类的tryAcquireAsync方法的实现
             lockInstance.lock(expire, TimeUnit.MILLISECONDS);
             return lockInstance;
         } catch (Exception e) {
@@ -43,7 +43,7 @@ public class RedissonLockService {
      * @return 释放成功返回true，否则返回false
      */
     public boolean releaseLock(RLock lockInstance) {
-    //⽤于检查当前线程是否持有该锁
+    //用于检查当前线程是否持有该锁
         if (lockInstance.isHeldByCurrentThread()) {
             lockInstance.unlock();
             return true;

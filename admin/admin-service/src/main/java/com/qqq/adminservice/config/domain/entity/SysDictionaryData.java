@@ -13,7 +13,7 @@ import lombok.Data;
 public class SysDictionaryData {
 
     /**
-     * ⾃增主键
+     * 自增主键
      */
     @TableId(value = "id", type = IdType.AUTO)
     private Long id;
@@ -44,7 +44,7 @@ public class SysDictionaryData {
     private Integer sort;
 
     /**
-     * 字典数据状态 1正常 0停⽤
+     * 字典数据状态 1正常 0停用
      */
     private Integer status;
 }

@@ -84,9 +84,9 @@ public class TokenService {
 
 
     /**
-     * 获取⽤户身份信息
+     * 获取用户身份信息
      *
-     * @return ⽤户信息
+     * @return 用户信息
      */
     public LoginUserDTO getLoginUser() {
         return getLoginUser(ServletUtil.getRequest());
@@ -94,9 +94,9 @@ public class TokenService {
 
 
     /**
-     * 设置⽤户身份信息
+     * 设置用户身份信息
      *
-     * @param loginUserDTO ⽤户身份信息
+     * @param loginUserDTO 用户身份信息
      */
     public void setLoginUser(LoginUserDTO loginUserDTO) {
         if (null != loginUserDTO && StringUtils.isNotEmpty(loginUserDTO.getToken())) {
@@ -105,9 +105,9 @@ public class TokenService {
     }
 
     /**
-     * 获取⽤户身份信息
+     * 获取用户身份信息
      * @param request 请求信息
-     * @return ⽤户信息
+     * @return 用户信息
      */
     public LoginUserDTO getLoginUser(HttpServletRequest request) {
 // 获取请求携带的令牌
@@ -117,9 +117,9 @@ public class TokenService {
 
 
     /**
-     * 获取⽤户身份信息
+     * 获取用户身份信息
      * @param token token信息
-     * @return ⽤户信息
+     * @return 用户信息
      */
     public LoginUserDTO getLoginUser(String token) {
         LoginUserDTO user = null;
@@ -136,7 +136,7 @@ public class TokenService {
 
 
     /**
-     * 删除⽤户缓存信息
+     * 删除用户缓存信息
      * @param token 信息
      */
     public void delLoginUser(String token) {
@@ -148,10 +148,10 @@ public class TokenService {
 
 
     /**
-     * 删除指定⽤户缓存信息
+     * 删除指定用户缓存信息
      *
-     * @param userId ⽤户id
-     * @param userFrom ⽤户来源
+     * @param userId 用户id
+     * @param userFrom 用户来源
      */
     public void delUser(Long userId, String userFrom) {
         if (null == userId) {
@@ -170,9 +170,9 @@ public class TokenService {
 
 
     /**
-     * 验证令牌有效期，相差不⾜120分钟，⾃动刷新缓存
+     * 验证令牌有效期，相差不⾜120分钟，自动刷新缓存
      *
-     * @param loginUserDTO ⽤户信息
+     * @param loginUserDTO 用户信息
      */
     public void verifyToken(LoginUserDTO loginUserDTO) {
         long expireTime = loginUserDTO.getExpireTime();

@@ -1,12 +1,12 @@
 package com.qqq.commondomain.constants;
 
 /**
- * 通⽤常量
+ * 通用常量
  */
 public class CommonConstants {
 
     /**
-     * 通⽤⽇期格式
+     * 通用⽇期格式
      */
     public static final String STANDARD_FORMAT = "yyyy-MM-dd HH:mm:ss";
     /**
