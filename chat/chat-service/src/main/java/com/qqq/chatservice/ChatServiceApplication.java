@@ -1,6 +1,7 @@
 package com.qqq.chatservice;
 
 
+import com.qqq.adminapi.appuser.feign.AppUserFeignClient;
 import lombok.extern.slf4j.Slf4j;
 import org.mybatis.spring.annotation.MapperScan;
 import org.springframework.boot.SpringApplication;
@@ -14,8 +15,9 @@ import org.springframework.cloud.openfeign.EnableFeignClients;
  */
 @Slf4j
 @MapperScan("com.qqq.**.mapper")
+//@EnableFeignClients(basePackageClasses= {AppUserFeignClient.class})
 @EnableFeignClients(basePackages = {"com.qqq.**.feign"})
-@SpringBootApplication(exclude = {DataSourceAutoConfiguration.class, RabbitAutoConfiguration.class})
+@SpringBootApplication
 public class ChatServiceApplication {
     public static void main(String[] args) {
         SpringApplication.run(ChatServiceApplication.class, args);

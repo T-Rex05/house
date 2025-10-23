@@ -1,4 +1,4 @@
-package com.qqq.chatservice.service;
+package com.qqq.chatservice.service.websocket;
 
 import com.qqq.chatservice.config.ServerEncoder;
 import com.qqq.chatservice.config.WebSocketConfig;
