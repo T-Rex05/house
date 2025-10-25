@@ -5,7 +5,7 @@ import org.springframework.stereotype.Service;
 @Service
 public class SnowflakeIdService {
     /**
-     * 数据中⼼ID(0~31)
+     * 数据中心ID(0~31)
      */
     private long datacenterId;
     /**
@@ -30,7 +30,7 @@ public class SnowflakeIdService {
  产⽣4096个ID序号<br>
  * 加起来刚好64位，为⼀个Long型。<br>
  * SnowFlake的优点是，整体上按照时间⾃增排序，并且整个分布式系统内不会产⽣ID碰撞
- (由数据中⼼ID和机器ID作区分)，并且效率较⾼，经测试，SnowFlake每秒能够产⽣26万ID左右。
+ (由数据中心ID和机器ID作区分)，并且效率较⾼，经测试，SnowFlake每秒能够产⽣26万ID左右。
  */
     /**
      * 开始时间截 2020-06-26 10:40:04

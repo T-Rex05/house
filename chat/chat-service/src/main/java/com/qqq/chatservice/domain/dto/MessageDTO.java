@@ -21,7 +21,7 @@ public class MessageDTO {
      */
     private Integer type;
     /**
-     * 消息正⽂
+     * 消息正文
      */
     private String content;
     /**

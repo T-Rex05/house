@@ -92,7 +92,7 @@ class ArgumentControllerTest {
         argumentAddReqDTO.setValue("9");
         argumentAddReqDTO.setConfigKey("picturesMax");
         argumentService.add(argumentAddReqDTO);
-        argumentAddReqDTO.setName("允许上传⽂件⼤⼩");
+        argumentAddReqDTO.setName("允许上传文件⼤⼩");
         argumentAddReqDTO.setValue("10");
         argumentAddReqDTO.setConfigKey("fileMax");
         argumentService.add(argumentAddReqDTO);

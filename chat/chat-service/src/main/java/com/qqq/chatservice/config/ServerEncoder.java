@@ -5,12 +5,12 @@ import jakarta.websocket.Encoder;
 import jakarta.websocket.EndpointConfig;
 
 /**
- * 定义将 Java 对象编码为 WebSocket 协议中的⽂本消息
+ * 定义将 Java 对象编码为 WebSocket 协议中的文本消息
  */
 public class ServerEncoder implements Encoder.Text<Object> {
     @Override
     public void destroy() {
-        // 清理资源，如关闭⽂件等
+        // 清理资源，如关闭文件等
     }
 
     @Override

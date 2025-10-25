@@ -6,8 +6,8 @@ import lombok.Getter;
 @Getter
 @AllArgsConstructor
 public enum WebSocketDataTypeEnum {
-    TEXT("text", "⽂本消息"),
-    HEART_BEAT("heart_beat", "⼼跳检测"),
+    TEXT("text", "文本消息"),
+    HEART_BEAT("heart_beat", "心跳检测"),
     CHAT("chat", "聊天消息");
 
     private final String type;

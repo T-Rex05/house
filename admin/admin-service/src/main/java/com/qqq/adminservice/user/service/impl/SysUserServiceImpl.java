@@ -69,7 +69,7 @@ public class SysUserServiceImpl implements ISysUserService {
         }
 
         // 2、校验密码
-        // 先解密，再加密（aes）：为了不让其明⽂传输。需要前后端约定密钥
+        // 先解密，再加密（aes）：为了不让其明文传输。需要前后端约定密钥
         //aes是对称加密，可逆，一旦秘钥泄露，所有密码都可被破解
         String password = AESUtil.decryptHex(passwordLoginDTO.getPassword());
         if (StringUtils.isEmpty(password)) {

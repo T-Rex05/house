@@ -44,11 +44,11 @@ public class OSSFileServiceImpl implements IFileService {
     public FileDTO upload(MultipartFile file) {
         try {
             InputStream inputStream = file.getInputStream();
-            //获取原始的⽂件名
+            //获取原始的文件名
             String originalFilename = file.getOriginalFilename();
             String extName =
                     originalFilename.substring(originalFilename.lastIndexOf(".") + 1);
-            //在oss中存储名字就是UUID + ⽂件的后缀名
+            //在oss中存储名字就是UUID + 文件的后缀名
             String objectName = ossProperties.getPathPrefix() +
                     UUID.randomUUID() + "." + extName;
             ObjectMetadata objectMetadata = new ObjectMetadata();

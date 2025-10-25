@@ -19,7 +19,7 @@ import java.util.concurrent.ThreadPoolExecutor;
 public class ThreadPoolConfig {
 
     /**
-     * 核⼼线程数
+     * 核心线程数
      */
     @Value("${thread.pool-executor.corePoolSize:5}")
     private Integer corePoolSize;

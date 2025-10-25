@@ -25,6 +25,7 @@ import org.springframework.stereotype.Component;
 import java.util.Arrays;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 import java.util.function.Function;
 import java.util.stream.Collectors;
 
@@ -134,12 +135,52 @@ public class SessionServiceImpl implements ISessionService {
 
     @Override
     public List<SessionGetResVO> list(SessionListReqDTO sessionListReqDTO) {
-        return List.of();
+        // 1. 查询当前登录用户下的已经聊过的会话id列表（按照会话的最后时间排序）
+        // 目标：必须聊过天才能查到
+        // 用户下的会话id列表什么时候存？ 不是在创建会话时存，而是在第一次发消息聊天才会存。
+        Long loginUserId = tokenService.getLoginUser().getUserId();
+        Set<Long> sessionIds = chatCacheService.getUserSessionsByCache(loginUserId);
+        if (CollectionUtils.isEmpty(sessionIds)) {
+            return Arrays.asList();
+        }
+
+        // 2. 查询会话状态详情，并构造结果
+        return sessionIds.stream()
+                .map(sessionId -> chatCacheService.getSessionDTOByCache(sessionId))
+                .filter(sessionDTO -> sessionDTO != null && sessionDTO.getLastMessageDTO() != null)
+                .map(sessionDTO -> {
+                    SessionGetResVO sessionGetResVO = new SessionGetResVO();
+                    sessionGetResVO.setSessionId(sessionDTO.getSessionId());
+                    MessageVO lastMessageVO = new MessageVO();
+                    BeanUtils.copyProperties(sessionDTO.getLastMessageDTO(), lastMessageVO);
+                    sessionGetResVO.setLastMessageVO(lastMessageVO);
+                    sessionGetResVO.setLastSessionTime(sessionDTO.getLastSessionTime());
+                    sessionGetResVO.setNotVisitedCount(
+                            sessionDTO.getFromUser(loginUserId).getNotVisitedCount());
+                    sessionGetResVO.setOtherUser(
+                            sessionDTO.getToUser(loginUserId).getUser().convertToVO());
+                    return sessionGetResVO;
+                }).collect(Collectors.toList());
+
     }
 
     @Override
     public Boolean hasHouse(SessionHouseReqDTO sessionHouseReqDTO) {
-        return null;
+
+        // 查会话详细信息（Redis）
+        SessionStatusDetailDTO sessionDTO =
+                chatCacheService.getSessionDTOByCache(sessionHouseReqDTO.getSessionId());
+        if (null == sessionDTO) {
+            throw new ServiceException("会话id有误，不存在其会话信息！");
+        }
+
+        Set<Long> houseIds = sessionDTO.getHouseIds();
+        if (CollectionUtils.isEmpty(houseIds)) {
+            return false;
+        }
+
+        return houseIds.contains(sessionHouseReqDTO.getHouseId());
+
     }
 
 

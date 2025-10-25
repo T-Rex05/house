@@ -22,7 +22,7 @@ public class R<T> {
     /**
      * 成功响应
      *
-     * @return 响应报⽂
+     * @return 响应报文
      * @param <T> 数据类型
      */
     public static <T> R<T> ok() {
@@ -32,7 +32,7 @@ public class R<T> {
     /**
      * 成功响应
      * @param data 响应数据
-     * @return 响应报⽂
+     * @return 响应报文
      * @param <T> 数据类型
      */
     public static <T> R<T> ok(T data) {
@@ -44,7 +44,7 @@ public class R<T> {
      * 成功响应
      * @param data 响应数据
      * @param msg 响应消息
-     * @return 响应报⽂
+     * @return 响应报文
      * @param <T> 数据类型
      */
     public static <T> R<T> ok(T data, String msg) {
@@ -55,7 +55,7 @@ public class R<T> {
 
     /**
      * 失败响应
-     * @return 响应报⽂
+     * @return 响应报文
      * @param <T> 数据类型
      */
     public static <T> R<T> fail() {
@@ -68,7 +68,7 @@ public class R<T> {
     /**
      * 失败响应
      * @param msg 响应消息
-     * @return 响应报⽂
+     * @return 响应报文
      * @param <T> 数据类型
      */
     public static <T> R<T> fail(String msg) {
@@ -81,7 +81,7 @@ public class R<T> {
      * 失败响应
      * @param code 响应码
      * @param msg 响应消息
-     * @return 响应报⽂
+     * @return 响应报文
      * @param <T> 数据类型
      */
     public static <T> R<T> fail(Integer code,String msg) {
@@ -93,7 +93,7 @@ public class R<T> {
     /**
      * 失败响应
      * @param data 响应数据
-     * @return 响应报⽂
+     * @return 响应报文
      * @param <T> 数据类型
      */
     public static <T> R<T> fail(T data) {
@@ -107,7 +107,7 @@ public class R<T> {
      * 失败响应
      * @param data 响应数据
      * @param msg 响应消息
-     * @return 响应报⽂
+     * @return 响应报文
      * @param <T> 数据类型
      */
     public static <T> R<T> fail(T data, String msg) {
@@ -120,7 +120,7 @@ public class R<T> {
      * @param data 响应数据
      * @param code 响应编码
      * @param msg 响应消息
-     * @return 响应报⽂
+     * @return 响应报文
      * @param <T> 数据类型
      */
     private static <T> R<T> restResult(T data, int code , String msg) {
