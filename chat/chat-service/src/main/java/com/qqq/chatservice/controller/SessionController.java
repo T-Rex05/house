@@ -37,7 +37,7 @@ public class SessionController {
     }
 
     /**
-     * 获取两⽤⼾会话信息
+     * 获取两⽤户会话信息
      *
      * @param sessionGetReqDTO
      * @return

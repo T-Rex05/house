@@ -6,8 +6,8 @@ import lombok.Data;
 @Data
 public class SessionGetReqDTO {
 
-    @NotNull(message = "⽤⼾1 id不能为空！")
+    @NotNull(message = "⽤户1 id不能为空！")
     private Long userId1;
-    @NotNull(message = "⽤⼾2 id不能为空！")
+    @NotNull(message = "⽤户2 id不能为空！")
     private Long userId2;
 }
