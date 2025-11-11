@@ -11,6 +11,7 @@ import org.springframework.data.redis.core.script.DefaultRedisScript;
 import org.springframework.stereotype.Component;
 
 import java.util.*;
+import java.util.concurrent.ThreadLocalRandom;
 import java.util.concurrent.TimeUnit;
 
 @Component
@@ -19,6 +20,8 @@ public class RedisService {
     @Autowired
     @Qualifier("customRedisTemplate")
     private RedisTemplate redisTemplate;
+
+    private static final int randomTime = ThreadLocalRandom.current().nextInt(3, 7);
 
 //************************ 基本操作 ***************************
     /**
@@ -143,7 +146,7 @@ public class RedisService {
     //将数据转为Json字符串存⼊
     public <T> void setCacheObject(final String key, final T value,
                                    long timeout, TimeUnit timeUnit){
-        redisTemplate.opsForValue().set(key, value, timeout, timeUnit);
+        redisTemplate.opsForValue().set(key, value, timeout + randomTime, timeUnit);
     }
 
     //缓存String数据，如果该键不存在则存储，若已存在则不存储。
